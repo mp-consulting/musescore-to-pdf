@@ -3,7 +3,7 @@
 source 'https://rubygems.org'
 
 # Runtime dependency of scripts/pdf_to_score.rb (bundled gem since Ruby 3.0).
-gem 'rexml', '~> 3.4'
+gem 'rexml', '~> 3.5'
 
 group :development, :test do
   gem 'rspec', '~> 3.13'
